@@ -1,5 +1,5 @@
 <h1>Learning outcomes</h1>
-<img src="https://user-images.githubusercontent.com/79635315/153168197-ae36f788-efd4-4f9a-873a-efe1472b79ba.png">
+<img src="https://user-images.githubusercontent.com/79635315/153168197-ae36f788-efd4-4f9a-873a-efe1472b79ba.png" width="50%">
 
 ### 0 My Individual Project:
 
