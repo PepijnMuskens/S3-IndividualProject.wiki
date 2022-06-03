@@ -27,9 +27,9 @@ For the backend of the group project we made 2 backends witch are deployed on a 
 ### 6 You analyze (non-functional) requirements, elaborate (architectural) designs and validate them using multiple types of test techniques:
 
 During the start of our group project I started designing different ways to set up the backend of our project. This first image is an simple design of the backend structure we settled on using for the whole project. Before we settled on this design I thought of other ways to set up the backend. One idea was to store all the data in an SQL database, this would be more easy for us to implement since we all had some experience with this but in the end we decided that an NoSQL type database would be better to store the many different varieties of products.  
-<img src="https://user-images.githubusercontent.com/79635315/171809667-9b76ce9f-c8e5-4a07-b030-1eda44cd1e32.png">
+<img src="https://user-images.githubusercontent.com/79635315/171809667-9b76ce9f-c8e5-4a07-b030-1eda44cd1e32.png" width="50%">
 The image below is an design of the database if we would save the data in an mySQL database.
-<img src="https://user-images.githubusercontent.com/79635315/171811747-10999771-c6ee-4679-8ff5-91bd8d4a1368.png">
+<img src="https://user-images.githubusercontent.com/79635315/171811747-10999771-c6ee-4679-8ff5-91bd8d4a1368.png" width="50%">
 
 ### 7 You analyze and describe simple business processes that are related to your project:
 
