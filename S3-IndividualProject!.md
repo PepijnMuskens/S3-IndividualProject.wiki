@@ -14,9 +14,11 @@ After a few days of making some test projects i learned the basics of vue. My ba
 
 ### 3 You choose and implement the most suitable agile software development method for your software project:
 
+We use the SCRUM method in our group project to develop our software. We think this is the most optimal way to work because we need a lot of smaller features and this way anyone can work on something they feel they are good at. I can look at the backlog and see what we need to do before our next Sprint. If everyone can stay motivated we should all be working on different parts to make a whole project.
+
 ### 4 You design and implement a (semi)automated software release process that matches the needs of the project context:
 
-I have started to try and automate the release of my backend. My project builds into a docker container and I am trying to upload it to a Microsoft Azure service but the automatic part of this pipeline isnt working yet. I can manualy push publish it to the server from visual studio but I still get errors in github.
+I have started to try and automate the release of my backend. My project builds into a docker container and I am trying to upload it to a Microsoft Azure service but the automatic part of this pipeline is not working yet. I can manually push publish it to the server from visual studio but I still get errors in github.
 
 For the backend of the group project we made 2 backends witch are deployed on a azure server. to make sure every group member could publish their changes I implemented an automated deploy on the main branches of these projects. I had tried this before on my own project and got some errors but after a bit of debugging I got it working and fixed the issue in my own project as well.
 
