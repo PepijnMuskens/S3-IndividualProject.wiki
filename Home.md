@@ -6,6 +6,7 @@
 <a href="https://github.com/PepijnMuskens/S3-IndividualProject/wiki/2-You-use-software-tooling-and-methodology-that-continuously-monitors-and-improve-the-software-quality-during-software-development:">2 You use software tooling and methodology that continuously monitors and improve the software quality during software development</a>
 
 <a href="https://github.com/PepijnMuskens/S3-IndividualProject/wiki/3-You-choose-and-implement-the-most-suitable-agile-software-development-method-for-your-software-project:">3 You choose and implement the most suitable agile software development method for your software project</a>
+
 <a href="https://github.com/PepijnMuskens/S3-IndividualProject/wiki/4-You-design-and-implement-a-(semi)automated-software-release-process-that-matches-the-needs-of-the-project-context:">4 You design and implement a (semi)automated software release process that matches the needs of the project context</a>
 
 <a href="https://github.com/PepijnMuskens/S3-IndividualProject/wiki/5-You-recognize-and-take-into-account-cultural-differences-between-project-stakeholders-and-ethical-aspects-in-software-development:">5 You recognize and take into account cultural differences between project stakeholders and ethical aspects in software development</a>
