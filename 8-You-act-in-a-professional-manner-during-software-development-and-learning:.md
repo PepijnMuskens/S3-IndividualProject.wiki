@@ -1,0 +1,1 @@
+After every sprint review for the group project we discus with the stakeholders what featueres they would like us to implement in the next sprint. I try to make sure we dont promise to much and sometimes tell them them what we would like to make next.
