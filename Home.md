@@ -1,7 +1,7 @@
 # Portofolio Pepijn Muskens Semester 3
 
 ### Learning outcomes
-<link href="https://github.com/PepijnMuskens/S3-IndividualProject/wiki/S3-IndividualProject" test>
+<link href="https://github.com/PepijnMuskens/S3-IndividualProject/wiki/S3-IndividualProject">test<link/>
 
 <img src="https://user-images.githubusercontent.com/79635315/153168197-ae36f788-efd4-4f9a-873a-efe1472b79ba.png" width="50%">
 
