@@ -2,7 +2,8 @@ Our Group exist out of mostly Dutch students, who are all born and raised in the
 
 To test if we realy had the same ideas for different senario's we did a test from the presentation about culture. 
 
-Questions \n
+Questions
+
 1.
 ![image](https://user-images.githubusercontent.com/79635315/174075129-ffb0595a-8dc6-4aa1-8df6-354ba4a38dfb.png)
 
@@ -19,9 +20,15 @@ Questions \n
 ![image](https://user-images.githubusercontent.com/79635315/174075250-2ddeba53-112e-4b60-9b0e-96a4571a4273.png)
 
 Answers
-      Bas: A, B, C, True, A\n
+
+      Bas: A, B, C, True, A
+
       Jenson: A, B, C, True, A
+
       Pepijn: A, A, C, True, B
+
       Coen: A, B, C, True, A
+
       Marijn: C, A, C, False, A
+
 Most of our answers were the same 
