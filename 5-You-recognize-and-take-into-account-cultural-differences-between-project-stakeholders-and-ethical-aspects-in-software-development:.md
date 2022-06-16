@@ -31,4 +31,4 @@ Answers
 
       Marijn: C, A, C, False, A
 
-Most of our answers were the same 
+Most of our answers were the same but for the questions we didn't agree on we argued about why we felt this way. The third question had the most devided answers we all felt the questions was a bit vage but we all respected each others answers.
