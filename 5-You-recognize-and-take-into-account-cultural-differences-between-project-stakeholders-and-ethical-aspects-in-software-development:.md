@@ -32,3 +32,6 @@ Answers
       Marijn: C, A, C, False, A
 
 Most of our answers were the same but for the questions we didn't agree on we argued about why we felt this way. The third question had the most devided answers we all felt the questions was a bit vage but we all respected each others answers.
+
+
+The ethical aspects of software development are often overlooked. As a software engeneer you can often create somthing new and exiting without thinking about the ethical consequences. If someone can create an self driving car they might not think about if they should. How would people feel if the car causes an accident and someone loses their life for a bug in the code. But their are also the less extreme variants. For example how far can companies go with gathering data from online users and targiting them with spesific ads.
