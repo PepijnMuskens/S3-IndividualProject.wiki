@@ -2,3 +2,5 @@ During the start of our group project I started designing different ways to set 
 The second image is an design of the database if we would save the data in an mySQL database.
 <img src="https://user-images.githubusercontent.com/79635315/171809667-9b76ce9f-c8e5-4a07-b030-1eda44cd1e32.png" width="45%">
 <img src="https://user-images.githubusercontent.com/79635315/171811747-10999771-c6ee-4679-8ff5-91bd8d4a1368.png" width="45%">
+
+In my individual project i wanted to make an bingo application with challenges from other games. What I wanted to do the most was the Bingo part of the game but before I could work on this I needed a way to make challenges and add them to a game. If I had even more time I wanted to make multiple gamemodes like domination where each challenge could only be done by one player and the game was won by the player who completed the most challenges. This was a non functional requirement because I first needed to make the rest of the application before this could function.
