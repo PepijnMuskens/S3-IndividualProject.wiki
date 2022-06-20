@@ -1,3 +1,7 @@
 We use the SCRUM method in our group project to develop our software. We think this is the most optimal way to work because we need a lot of smaller features and this way anyone can work on something they feel they are good at. I can look at the backlog and see what we need to do before our next Sprint. If everyone can stay motivated we should all be working on different parts to make a whole project.
 
+I worked with the agile methode before in our group project in the previous semester. This semester felt mostly the same we have tasks devided for everyone but only a few people realy work on the project. I think we could inprove on this as a group better keeping track of how many points every userstory is worth and how many points each of our group members has done. 
+
+This semester a few of us in our group were to foccused on just a few of the 12 agile principles where we wanted to deliver working software to the customer that we forgot the other principles of working as a team. Our retrospectives had to little inpackt on our workflow and I think I should have asked if others needed help more. Even if it slowed me down for a little bit it would pay itself back if more work would be done later.
+
 During one of our sprint reviews we visited World of Content to see how they operate and get a small tour of their company. I asked about part time jobs and they told me they have a lot of people working on different smaller features and new proofs of concept, just like in scrum.
