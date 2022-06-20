@@ -5,4 +5,5 @@ To keep our Group project running we made a flowchart we could follow for every 
 ![image](https://user-images.githubusercontent.com/79635315/174073641-a9b7d25e-a1a7-46eb-9089-52127faf2493.png)
 
 If someone wanted to add a new product they could follow the Buisness process below. By drawing these processes out you can easily see if there are any senarios where you dont have an answer for or if the process would be intuetive for an user. In our our original process we the user would have to fill in every atribute themself and no new atributes would be added by selecting a category.
+
 ![image](https://user-images.githubusercontent.com/79635315/174683185-b01fcdef-a514-4ca9-ad87-203e22ab4206.png)
