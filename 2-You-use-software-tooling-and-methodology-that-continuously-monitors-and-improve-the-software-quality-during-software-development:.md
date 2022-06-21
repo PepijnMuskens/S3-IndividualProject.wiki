@@ -15,7 +15,7 @@ For the api gateway it was mostly a few lines of unused code which I used during
 
 ![image](https://user-images.githubusercontent.com/79635315/174844493-38976b2b-cddb-457a-ae45-c944ad4f001c.png)
 
-To test the quality of the frontend of my application I used sonarcloud. I was positively surprised by the results of the scans but still wanted to try and improve on them below are the before and after results. 
+To test the quality of the frontend of my application I used sonarcloud. I was positively surprised by the results of the scans but still wanted to try and improve on them below are the before and after results. I managed to solve every issue the scan found for my project.
 ![image](https://user-images.githubusercontent.com/79635315/174844128-e5f169bc-dfac-4e15-b6f3-d1611c325bae.png)
 ![image](https://user-images.githubusercontent.com/79635315/174848722-e7e1589a-58f4-475b-b8d9-ee93632166e5.png)
 
