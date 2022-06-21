@@ -10,3 +10,5 @@ I wanted to implement this in my pipeline so I could test it everytime a new cha
 To check if the quality of my code was acceptable I used SonarQube. I Added all my backend projects and got mostly positive results. The project with the most issues was SteamBingoGame, I was already expecting this since it still had a lot of bug in it. I decided to try and improve every project at least a bit.
 
 ![image](https://user-images.githubusercontent.com/79635315/174779534-262c654f-9d71-4fef-a6c1-af0d98cb51d5.png)
+
+for the api gateway it was mostly a few lines of unused code which i used during testing. In my brand service most of my issues were making variables readonly were possible.
