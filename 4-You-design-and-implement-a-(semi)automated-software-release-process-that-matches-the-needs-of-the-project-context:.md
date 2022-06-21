@@ -4,6 +4,7 @@ For the backend of the group project we made 2 backends witch are deployed on a 
 ![image](https://user-images.githubusercontent.com/79635315/174670529-b07f8175-5e63-4195-9d23-1ae0b68bc44c.png)
 
 To make sure only working code was sent to the master branch i desided to work with a feature branch system. This way I could make a new feature but if it broke something in my overal code i could easily go back to the last version on the main branch.
+
 ![image](https://user-images.githubusercontent.com/79635315/174740633-eb1c4c93-2975-410a-9934-b1db849bef2e.png)
 
 At the end of the semester i used up all my credits for azure and realised i was getting to dependend on azure. Our group project didn't have any data anymore and I could only run my own project localy. To solve this I added docker to my project so I could build docker images and upload them to dockerhub. This way someone else in my group could pull the docker image from dockerhub and publish it. 
