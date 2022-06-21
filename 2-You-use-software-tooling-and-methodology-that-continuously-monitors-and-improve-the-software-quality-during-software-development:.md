@@ -21,3 +21,5 @@ To test the quality of the frontend of my application I used sonarcloud. I was p
 
 
  
+SonarQube https://app.codacy.com/organizations/gh/PepijnMuskens/repositories
+SonarCloud https://sonarcloud.io/projects
