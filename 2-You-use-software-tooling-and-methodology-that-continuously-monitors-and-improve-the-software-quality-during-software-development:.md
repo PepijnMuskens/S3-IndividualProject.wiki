@@ -6,3 +6,7 @@ To test the frontend of my project I started using Cypress. it can run e2e tests
 ![image](https://user-images.githubusercontent.com/79635315/174083381-3fc559a0-db3e-4a13-bfd9-0794fe55f8a1.png)
 
 I wanted to implement this in my pipeline so I could test it everytime a new change was commited to Git but my deployed server for my backend used all my credits so I wasn't able to test without running backend localy.
+
+To check if the quality of my code was acceptable I used SonarQube. I Added all my backend projects and got mostly positive results. The project with the most issues was SteamBingoGame, I was already expecting this since it still had a lot of bug in it. I decided to try and improve every project at least a bit.
+
+![image](https://user-images.githubusercontent.com/79635315/174779534-262c654f-9d71-4fef-a6c1-af0d98cb51d5.png)
