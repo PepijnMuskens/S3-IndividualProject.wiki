@@ -11,4 +11,4 @@ To check if the quality of my code was acceptable I used SonarQube. I Added all 
 
 ![image](https://user-images.githubusercontent.com/79635315/174779534-262c654f-9d71-4fef-a6c1-af0d98cb51d5.png)
 
-for the api gateway it was mostly a few lines of unused code which i used during testing. In my brand service most of my issues were making variables readonly were possible.
+for the api gateway it was mostly a few lines of unused code which i used during testing. In my brand service most of my issues were making variables readonly were possible. this was mostly the same in my productservice and the bingocreator with some feedback on adding '{' on if statments.
