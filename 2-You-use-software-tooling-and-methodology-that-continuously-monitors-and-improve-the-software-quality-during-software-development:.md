@@ -11,4 +11,10 @@ To check if the quality of my code was acceptable I used SonarQube. I Added all 
 
 ![image](https://user-images.githubusercontent.com/79635315/174779534-262c654f-9d71-4fef-a6c1-af0d98cb51d5.png)
 
-for the api gateway it was mostly a few lines of unused code which I used during testing. In my brand service most of my issues were making variables readonly were possible. this was mostly the same in my productservice and the bingocreator with some feedback on adding '{' on if statements. The steam game service took the most work and had the most issues. Still most of the issues were the same as before with here and there a few new once. All and all I was happy to get all my projects an A as rating.
+For the api gateway it was mostly a few lines of unused code which I used during testing. In my brand service most of my issues were making variables readonly were possible. this was mostly the same in my productservice and the bingocreator with some feedback on adding '{' on if statements. The steam game service took the most work and had the most issues. Still most of the issues were the same as before with here and there a few new once. All and all I was happy to get all my projects an A as rating.
+
+![image](https://user-images.githubusercontent.com/79635315/174844493-38976b2b-cddb-457a-ae45-c944ad4f001c.png)
+
+To test the quality of the frontend of my application I used sonarcloud. I was positively surprised by the results of the scans but still wanted to try and improve on them below are the before and after results. 
+![image](https://user-images.githubusercontent.com/79635315/174844128-e5f169bc-dfac-4e15-b6f3-d1611c325bae.png)
+ 
